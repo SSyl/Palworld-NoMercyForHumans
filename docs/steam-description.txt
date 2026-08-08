@@ -1,0 +1,42 @@
+[h1]No Mercy For Humans[/h1]
+Makes the Mercy Ring, Pal Tamer's Glasses, and the Mercy Hit passive stop working on humans.
+
+Mercy exists so you can knock a pal down to 1 HP and catch it. It also spares every thug, executioner, and crusher you swing at, which means a fight that should have ended in a couple hits keeps going while they sit at 1 HP and shoot you. You have to take the ring off to clear a camp, then put it back on to hunt pals.
+
+With this mod, a human that Mercy would have spared dies instead. Pals are still spared exactly as before, and Mercy itself is untouched. Nothing else changes.
+
+[h2]Requirements[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3625223587]UE4SS Experimental (Palworld)[/url] (Steam Workshop)
+[/list]
+Subscribe to both this and UE4SS Experimental, then enable them in-game under Options -> Mod Management and restart.
+
+[h2]Multiplayer[/h2]
+[list]
+[*]Playing solo, or hosting for friends from inside the game: subscribe on your own PC.
+[*]Dedicated server: install it on the server, not on your PC.
+[*]Joining someone else's server: you don't need it. Only the machine running the world does.
+[*]Subscribing on your PC while you play on someone else's server does nothing at all.
+[/list]
+A client-only install says so in the log rather than failing quietly.
+
+[h2]Running it with True Mercy[/h2]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3773035536]True Mercy[/url] stops burn and poison killing a pal at 1 HP, and by default it protects human NPCs too. Set its [b]ProtectHumanNPCs[/b] to false and burn and poison stay free to finish humans while pals keep their floor.
+
+[h2]Config Options[/h2]
+Optional, in Mods\NoMercyForHumans\Scripts\config.lua:
+[list]
+[*][b]KillHumans[/b] (default true): humans Mercy would have spared die instead.
+[*][b]DebugLogging[/b] (default false): logs one line per human finished. Errors and warnings are logged either way.
+[/list]
+Anything missing or mistyped falls back to its default and says so in the log.
+
+[h2]Frequently Asked Questions[/h2]
+[list]
+[*][b]Can you make it also work on bosses/predators/alphas/etc.?[/b] No, I purposefully made it very simple so it has low overhead and high performance.
+[*][b]It still says Mercy Hit when I kill a human with my ring on.[/b] I would have to make the mod required on both server and client to stop it from showing. I may do that eventually, but it's just a minor cosmetic detail.
+[/list]
+
+[h2]Links[/h2]
+Also available on [url=https://www.nexusmods.com/palworld/mods/4905]NexusMods[/url].
+Source code on [url=https://github.com/SSyl/Palworld-NoMercyForHumans]GitHub[/url].
