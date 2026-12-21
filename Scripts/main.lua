@@ -258,11 +258,16 @@ local function Finish(component, victim)
         return
     end
 
-    -- SlipDamage is the DoT primitive and carries no bCannotKill (Pal.hpp:20185), which is the
-    -- whole reason burn kills through Mercy. Here that is the point.
+    -- Causer becomes FPalDeadInfo::LastAttacker, and null credits the victim with its own death.
+    -- A stale handle has to be nil here, since the game dereferences whatever pointer it gets.
+    local causer = record.attacker:IsValid() and record.attacker or nil
+
+    -- SlipDamage is the DoT primitive and carries no bCannotKill, which is the whole reason burn
+    -- kills through Mercy. Here that is the point. Causer was added after 1.0.2, and UE4SS throws
+    -- unless every parameter is passed, nil included.
     finishing = true
     local okKill, killError = pcall(function()
-        component:SlipDamage(hp, true, DEAD_TYPE_ATTACK, false)
+        component:SlipDamage(hp, true, DEAD_TYPE_ATTACK, false, causer)
     end)
     finishing = false
 
