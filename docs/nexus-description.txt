@@ -20,7 +20,7 @@ Putting it on your own PC while you play on someone else's server does nothing a
 3. Start the game.[/color][/size]
 
 [size=4][b]Running it with True Mercy[/b][/size]
-[size=3][color=#D4D4D8][url=https://www.nexusmods.com/palworld/mods/4482]True Mercy[/url] stops burn and poison killing a pal at 1 HP, and by default it protects human NPCs too. Set its ProtectHumanNPCs to false and burn and poison stay free to finish humans while pals keep their floor.[/color][/size]
+[size=3][color=#D4D4D8][url=https://www.nexusmods.com/palworld/mods/4482]True Mercy[/url] stops burn and poison killing a pal at 1 HP, and by default it protects human NPCs too. Set its ProtectHumanNPCs to false and burn and poison stay free to finish humans while pals stay alive.[/color][/size]
 
 [size=4][b]Configuration[/b][/size]
 [size=3][color=#D4D4D8]Optional, in Mods\NoMercyForHumans\Scripts\config.lua:
@@ -40,7 +40,7 @@ I would have to make the mod required on both server and client to stop it from 
 
 [size=4][b]Requirements[/b][/size]
 [list]
-[*][size=3][color=#D4D4D8]Palworld 1.0.2[/color][/size][/*]
+[*][size=3][color=#D4D4D8]Palworld 1.1.1. If your game or server is still on 1.0.2, use version 1.0.0 of this mod instead.[/color][/size][/*]
 [*][size=3][color=#D4D4D8]UE4SS installed for Palworld[/color][/size][/*]
 [/list]
 

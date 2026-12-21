@@ -21,7 +21,7 @@ Subscribe to both this and UE4SS Experimental, then enable them in-game under Op
 A client-only install says so in the log rather than failing quietly.
 
 [h2]Running it with True Mercy[/h2]
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3773035536]True Mercy[/url] stops burn and poison killing a pal at 1 HP, and by default it protects human NPCs too. Set its [b]ProtectHumanNPCs[/b] to false and burn and poison stay free to finish humans while pals keep their floor.
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3773035536]True Mercy[/url] stops burn and poison killing a pal at 1 HP, and by default it protects human NPCs too. Set its [b]ProtectHumanNPCs[/b] to false and burn and poison stay free to finish humans while pals stay alive.
 
 [h2]Config Options[/h2]
 Optional, in Mods\NoMercyForHumans\Scripts\config.lua:
@@ -40,3 +40,45 @@ Anything missing or mistyped falls back to its default and says so in the log.
 [h2]Links[/h2]
 Also available on [url=https://www.nexusmods.com/palworld/mods/4905]NexusMods[/url].
 Source code on [url=https://github.com/SSyl/Palworld-NoMercyForHumans]GitHub[/url].
+
+Simplified Chinese (Machine Translated):
+
+[h2]简体中文 (Simplified Chinese)[/h2]
+[b]对人类不留情 (No Mercy For Humans)[/b]
+完整说明请参阅上方英文部分。
+
+让慈悲戒指、帕鲁驯养师眼镜以及「手下留情」被动技能对人类不再生效。
+
+「手下留情」的用途，是把帕鲁血量打到 1 点后将其捕获。但它同样会放过你砍中的每一个盗猎团员、粉碎者和执行小队，本来两三下就该结束的战斗被无限拖长，对方顶着 1 点血继续朝你开枪。想清掉一个营地，你就得先摘下戒指，回头抓帕鲁时再戴回去。
+
+安装本模组后，原本会被「手下留情」放过的人类将直接死亡。帕鲁依旧和以前一样受到保护，「手下留情」机制本身没有任何改动，其他内容一概不变。
+
+[b]前置需求[/b]
+UE4SS Experimental (Palworld)（Steam 创意工坊）
+需同时订阅本模组与 UE4SS Experimental，然后在游戏内「选项 → 管理Mod」中启用两者，并重启游戏。
+
+[b]多人游戏[/b]
+[list]
+[*]单人游戏，或在游戏内联机邀请好友：在自己的电脑上订阅即可。
+[*]专用服务器：安装在服务器上，而不是你自己的电脑。
+[*]加入他人的服务器：你无需安装。只有运行世界的那台机器需要。
+[*]在他人服务器上游玩时，自己订阅本模组不会产生任何效果。
+[/list]
+仅在客户端安装时，模组会在日志中说明，而不会毫无提示地失效。
+
+[b]与 True Mercy 搭配使用[/b]
+True Mercy 可以阻止点燃与中毒击杀只剩 1 点生命值的帕鲁，且默认同样保护人类 NPC。把它的 ProtectHumanNPCs 设为 false，点燃与中毒便能继续解决人类，同时帕鲁仍然存活。
+
+[b]配置选项[/b]
+可选，位于 Mods/NoMercyForHumans/Scripts/config.lua：
+[list]
+[*][b]KillHumans[/b]（默认 true）：原本会被「手下留情」放过的人类改为直接死亡。
+[*][b]DebugLogging[/b]（默认 false）：每解决一个人类记录一行日志。错误与警告无论如何都会记录。
+[/list]
+缺失或拼写错误的配置项会回退为默认值，并在日志中提示。
+
+[b]常见问题[/b]
+[list]
+[*][b]能不能让它对 BOSS、捕食者帕鲁、头目帕鲁之类的目标也生效？[/b] 不能。我刻意把它做得非常简单，以保证低开销、高性能。
+[*][b]戴着戒指击杀人类时，仍然会显示「手下留情」。[/b] 要让它不再显示，模组就必须在服务器和客户端同时安装。以后可能会做，但这只是一个无关紧要的显示细节。
+[/list]
