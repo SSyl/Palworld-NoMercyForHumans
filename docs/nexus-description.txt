@@ -40,7 +40,7 @@ I would have to make the mod required on both server and client to stop it from 
 
 [size=4][b]Requirements[/b][/size]
 [list]
-[*][size=3][color=#D4D4D8]Palworld 1.1.1. If your game or server is still on 1.0.2, use version 1.0.0 of this mod instead.[/color][/size][/*]
+[*][size=3][color=#D4D4D8]Palworld 1.1.1[/color][/size][/*]
 [*][size=3][color=#D4D4D8]UE4SS installed for Palworld[/color][/size][/*]
 [/list]
 
